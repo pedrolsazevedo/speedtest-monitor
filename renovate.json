@@ -7,7 +7,9 @@
   ],
   "timezone": "America/Sao_Paulo",
   "labels": ["dependencies"],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "packageRules": [
     {
       "description": "Group GitHub Actions updates",
